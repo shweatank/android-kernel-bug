@@ -1,0 +1,7 @@
+config TECHDHABA_BUGGY_DRIVER
+    bool "TechDhaba Kernel Bug Lab Version 1"
+    help
+      Intentionally dereference a NULL pointer.
+
+      This is an educational kernel bug.
+      Enabling it will intentionally crash the kernel.

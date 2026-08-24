@@ -1,0 +1,1 @@
+obj-$(CONFIG_TECHDHABA_BUGGY_DRIVER) += v1_buggy.o
