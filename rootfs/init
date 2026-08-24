@@ -1,0 +1,20 @@
+#!/bin/sh
+
+mount -t proc proc /proc
+mount -t sysfs sysfs /sys
+
+echo
+echo "===================================="
+echo " Android kernel QEMU laboratory"
+echo " Kernel booted successfully"
+echo "===================================="
+echo
+
+echo "Kernel:"
+uname -a
+
+echo
+echo "Starting shell..."
+echo
+
+exec /bin/sh

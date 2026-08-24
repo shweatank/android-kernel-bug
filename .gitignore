@@ -1,0 +1,11 @@
+kernel/.repo/
+kernel/.repo/
+out/
+*.log
+*.ko
+*.o
+*.a
+*.cmd
+*.d
+*.dtb
+*.dtbo
